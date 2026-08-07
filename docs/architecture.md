@@ -2,6 +2,10 @@
 
 ## Local Development Architecture
 
+![FactoryOps architecture](assets/architecture.svg)
+
+The same flow in plain text:
+
 ```text
 Kaggle datasets + synthetic generator
         |

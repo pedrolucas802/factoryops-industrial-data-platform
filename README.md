@@ -2,6 +2,8 @@
 
 FactoryOps is an end-to-end industrial data engineering and analytics platform that simulates factory operations, processes data through orchestrated pipelines, stores structured and semi-structured data, and exposes operational insights through a dashboard.
 
+![FactoryOps architecture](docs/assets/architecture.svg)
+
 ## Project Goal
 
 The goal is to simulate a real-world industrial analytics platform used to monitor:
